@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.duckdb
+*.parquet
+.venv/
+venv/
+.sanitize-denylist.txt
+analytics_lake/data/ga4/
+analytics_lake/data/gsc/
+fleet_monitoring/data/snapshots/
+fleet_monitoring/data/*.jsonl
