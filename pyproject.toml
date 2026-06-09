@@ -32,7 +32,7 @@ dashboard = [
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["core*", "fleet_monitoring*", "cf_automation*", "analytics_lake*"]
+include = ["core*", "skills*", "fleet_monitoring*", "cf_automation*", "analytics_lake*"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
