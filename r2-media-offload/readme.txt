@@ -5,7 +5,7 @@ Requires at least: 6.0
 Requires PHP: 8.0
 Tested up to: 6.7
 Stable tag: 0.2.2
-License: Proprietary
+License: MIT
 
 Offload all WordPress media (images + PDFs + videos + any file) to Cloudflare R2.
 Single-site MVP — Divi-aware, RankMath/Yoast schema-aware. Plain R2 URLs (no CF
@@ -93,7 +93,7 @@ Strips _r2mo_* attachment meta + disables URL rewriting. Local files in
   WP Rocket lazy-load (and similar) emits `data-lazy-src="/wp-content/uploads/..."`
   with no domain prefix to save HTML bytes. Pre-0.2.2 the rewriter only matched
   absolute URLs, causing a 5-10% leak rate on Divi service pages with lazy-loaded
-  inline content images. Confirmed on papillionaesthetics.com production test
+  inline content images. Confirmed on a production test site
   (66/1207 leak rate before fix).
   - Modified: `Rewriter::rewrite_urls_in_string()` — two-pass approach. Pass 1
     matches absolute URLs (existing behavior). Pass 2 matches relative paths with
@@ -126,7 +126,7 @@ Strips _r2mo_* attachment meta + disables URL rewriting. Local files in
 = 0.1.8 (2026-05-06) =
 * Output buffer Pattern 6: rewrites URLs inside <style>...</style> tag content
   (catches Divi's cached inline CSS background-image URLs).
-* georgousaesstg pilot reaches 100% R2 coverage on all tested pages.
+* Production pilot reaches 100% R2 coverage on all tested pages.
 
 = 0.1.7 (2026-05-06) =
 * Output buffer Pattern 5: rewrites URLs inside <script type="application/ld+json">
