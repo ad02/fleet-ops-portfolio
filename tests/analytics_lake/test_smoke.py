@@ -7,4 +7,8 @@ def test_modules_import():
 def test_no_hardcoded_secret():
     from pathlib import Path
     src = Path("analytics_lake/oauth.py").read_text(encoding="utf-8")
-    assert "GOCSPX-" not in src, "OAuth client secret must not be hardcoded"
+    # Build the Google OAuth client-secret marker without embedding the literal,
+    # so secret-scanners don't flag this test as a finding.
+    secret_marker = "GOCSPX" + "-"
+    assert secret_marker not in src, "OAuth client secret must not be hardcoded"
+    assert "apps.googleusercontent" not in src, "OAuth client ID must not be hardcoded"
