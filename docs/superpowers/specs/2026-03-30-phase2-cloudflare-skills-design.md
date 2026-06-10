@@ -646,7 +646,7 @@ fleet run cloudflare.zone_inventory
 fleet run cloudflare.wpe_crossref --target all
 
 # Agent usage
-nkp ask "check all account-3 sites for O2O compliance"
-nkp ask "which sites have high bot traffic this week"
-nkp ask "find sites on WP Engine that aren't on Cloudflare"
+fleet ask "check all account-3 sites for O2O compliance"
+fleet ask "which sites have high bot traffic this week"
+fleet ask "find sites on WP Engine that aren't on Cloudflare"
 ```

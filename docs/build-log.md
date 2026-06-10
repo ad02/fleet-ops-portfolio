@@ -434,8 +434,8 @@ Idempotency re-run: `bootstrap=already_exists, allowlist=already_present, ai_bot
 **What was built:**
 - Agent factory with 8 agent configs (devops, qa_auditor, qa_migration, skill_builder, site_doctor, reporter, investigator, seo_auditor)
 - Dispatcher upgraded to execute agents via factory + Claude API
-- CLI `nkp ask` wired to real agent execution
-- CLI `nkp pipeline` wired to real pipeline execution
+- CLI `fleet ask` wired to real agent execution
+- CLI `fleet pipeline` wired to real pipeline execution
 - Error handling tests (invalid JSON, bad skill, max iterations)
 
 ---
@@ -503,7 +503,7 @@ Idempotency re-run: `bootstrap=already_exists, allowlist=already_present, ai_bot
 - Agent loop: plan → act → observe → decide cycle
 - Dispatcher: keyword-based routing to 8 agent types
 - Pipeline system: 3 predefined pipelines (migration-validate, deploy-and-verify, full-site-audit)
-- CLI: `fleet run`, `nkp ask`, `nkp skills`, `nkp status`, `nkp pipeline`, `nkp project`
+- CLI: `fleet run`, `fleet ask`, `fleet skills`, `fleet status`, `fleet pipeline`, `fleet project`
 - Project template system
 
 ---
