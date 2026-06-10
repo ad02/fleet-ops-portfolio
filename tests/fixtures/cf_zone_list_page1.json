@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "result": [
+    {"id": "zone_001", "name": "drjones.com", "status": "active", "plan": {"name": "Pro"}},
+    {"id": "zone_002", "name": "smithderm.com", "status": "active", "plan": {"name": "Pro"}}
+  ],
+  "result_info": {"page": 1, "per_page": 50, "count": 2, "total_count": 4, "total_pages": 2}
+}

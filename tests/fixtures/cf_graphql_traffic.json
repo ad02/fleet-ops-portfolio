@@ -1,0 +1,15 @@
+{
+  "data": {
+    "viewer": {
+      "zones": [
+        {
+          "httpRequests1dGroups": [
+            {"dimensions": {"date": "2026-03-24"}, "sum": {"requests": 6500, "cachedRequests": 5200, "bytes": 45000000, "cachedBytes": 36000000, "threats": 1800}, "uniq": {"uniques": 320}},
+            {"dimensions": {"date": "2026-03-25"}, "sum": {"requests": 6200, "cachedRequests": 4900, "bytes": 42000000, "cachedBytes": 33000000, "threats": 1600}, "uniq": {"uniques": 310}},
+            {"dimensions": {"date": "2026-03-26"}, "sum": {"requests": 6800, "cachedRequests": 5500, "bytes": 48000000, "cachedBytes": 39000000, "threats": 2000}, "uniq": {"uniques": 340}}
+          ]
+        }
+      ]
+    }
+  }
+}

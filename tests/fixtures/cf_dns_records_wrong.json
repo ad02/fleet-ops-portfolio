@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "result": [
+    {"id": "rec_001", "type": "CNAME", "name": "www.smithderm.com", "content": "smithderm.wpengine.com", "proxied": false, "ttl": 300},
+    {"id": "rec_002", "type": "A", "name": "smithderm.com", "content": "141.193.213.10", "proxied": false, "ttl": 1}
+  ]
+}

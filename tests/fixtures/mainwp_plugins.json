@@ -1,0 +1,7 @@
+[
+  {"name": "SEOPress", "slug": "seopress", "version": "8.2", "active": 1, "update_available": false},
+  {"name": "Contact Form 7", "slug": "contact-form-7", "version": "6.0", "active": 1, "update_available": true, "new_version": "6.1"},
+  {"name": "Perfmatters", "slug": "perfmatters", "version": "2.3", "active": 1, "update_available": false},
+  {"name": "Wordfence", "slug": "wordfence", "version": "7.11", "active": 1, "update_available": false},
+  {"name": "Old Plugin", "slug": "old-plugin", "version": "1.0", "active": 0, "update_available": false}
+]

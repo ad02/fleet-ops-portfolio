@@ -1,0 +1,7 @@
+{
+  "results": [
+    {"id": "dom_001", "name": "drjones.com", "primary": true, "redirect_to": null},
+    {"id": "dom_002", "name": "www.drjones.com", "primary": false, "redirect_to": "drjones.com"}
+  ],
+  "count": 2
+}

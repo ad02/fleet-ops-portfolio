@@ -6,7 +6,7 @@ structure plus an "error" marker, so one bad zone never aborts a fleet run.
 from __future__ import annotations
 from datetime import datetime, timedelta, timezone
 
-from skills.cloudflare.client import CloudflareClient
+from cf_automation.client import CloudflareClient
 from .digest import build_digest
 
 _ANALYTICS_QUERY = """

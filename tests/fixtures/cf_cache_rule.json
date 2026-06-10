@@ -1,0 +1,16 @@
+{
+  "success": true,
+  "result": {
+    "id": "ruleset_003",
+    "phase": "http_request_cache_settings",
+    "rules": [
+      {
+        "id": "rule_cache_001",
+        "expression": "(http.host eq \"www.drjones.com\" and not starts_with(http.request.uri.path, \"/wp-\") and not http.cookie contains \"wordpress_logged_in\")",
+        "action": "set_cache_settings",
+        "action_parameters": {"cache": true, "edge_ttl": {"mode": "override_origin", "default": 7200}},
+        "description": "Cache HTML (exclude WP)"
+      }
+    ]
+  }
+}

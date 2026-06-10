@@ -1,0 +1,7 @@
+{
+  "results": [
+    {"id": "acc_001", "name": "account-1", "first_name": "Account", "last_name": "Co 1"},
+    {"id": "acc_002", "name": "account-2", "first_name": "Account", "last_name": "Co 2"}
+  ],
+  "count": 2
+}

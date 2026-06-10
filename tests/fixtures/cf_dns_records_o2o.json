@@ -1,0 +1,7 @@
+{
+  "success": true,
+  "result": [
+    {"id": "rec_001", "type": "CNAME", "name": "www.drjones.com", "content": "wp.wpenginepowered.com", "proxied": true, "ttl": 1},
+    {"id": "rec_002", "type": "A", "name": "drjones.com", "content": "141.193.213.10", "proxied": false, "ttl": 1}
+  ]
+}

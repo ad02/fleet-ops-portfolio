@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "result": [
+    {"id": "zone_003", "name": "example-medspa.com", "status": "active", "plan": {"name": "Pro"}},
+    {"id": "zone_004", "name": "example-plasticsurg.com", "status": "active", "plan": {"name": "Pro"}}
+  ],
+  "result_info": {"page": 2, "per_page": 50, "count": 2, "total_count": 4, "total_pages": 2}
+}

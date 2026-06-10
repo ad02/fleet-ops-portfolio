@@ -1,0 +1,28 @@
+{
+  "data": {
+    "boards": [
+      {
+        "items_page": {
+          "items": [
+            {
+              "name": "Dr. Jones - drjones.com",
+              "column_values": [
+                {"id": "status", "text": "Working on it"},
+                {"id": "text0", "text": "drjones.com"},
+                {"id": "text1", "text": "Dr. Jones"}
+              ]
+            },
+            {
+              "name": "Smith Derm - smithderm.com",
+              "column_values": [
+                {"id": "status", "text": "Notice to Cancel"},
+                {"id": "text0", "text": "smithderm.com"},
+                {"id": "text1", "text": "Smith Dermatology"}
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

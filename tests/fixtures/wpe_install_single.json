@@ -1,0 +1,11 @@
+{
+  "id": "inst_001",
+  "name": "drjones",
+  "environment": "production",
+  "status": "active",
+  "cname": "drjones.wpengine.com",
+  "php_version": "8.2",
+  "is_multisite": false,
+  "account": {"id": "acc_001"},
+  "primary_domain": "drjones.com"
+}

@@ -1,0 +1,12 @@
+{
+  "data": {
+    "viewer": {
+      "zones": [
+        {
+          "httpRequests1dGroups": [],
+          "firewallEventsAdaptiveGroups": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+[
+  {"type": "plugin", "slug": "contact-form-7", "current_version": "6.0", "new_version": "6.1", "sites": [1, 2]},
+  {"type": "core", "current_version": "6.6", "new_version": "6.7", "sites": [2]}
+]

@@ -11,7 +11,7 @@ import json
 import sys
 from datetime import date, datetime, timezone
 
-from skills.cloudflare.client import get_cf_client
+from cf_automation.client import get_cf_client
 from . import wpe_api, cf_api, roster as roster_mod, overlay as overlay_mod, probes as probes_mod
 from .models import SCHEMA_VERSION, SNAPSHOTS_DIR
 

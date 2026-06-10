@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Jones",
+    "url": "https://drjones.com",
+    "wp_version": "6.7",
+    "php_version": "8.2",
+    "child_plugin_version": "5.0",
+    "status": "connected",
+    "last_sync": "2026-03-30T08:00:00Z",
+    "health_value": 85
+  },
+  {
+    "id": 2,
+    "name": "Smith Dermatology",
+    "url": "https://smithderm.com",
+    "wp_version": "6.6",
+    "php_version": "8.1",
+    "child_plugin_version": "5.0",
+    "status": "connected",
+    "last_sync": "2026-03-30T07:55:00Z",
+    "health_value": 72
+  }
+]

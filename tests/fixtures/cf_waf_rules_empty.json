@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "result": {
+    "id": "ruleset_002",
+    "phase": "http_request_firewall_custom",
+    "rules": []
+  }
+}

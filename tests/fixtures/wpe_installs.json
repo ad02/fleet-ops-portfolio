@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "id": "inst_001",
+      "name": "drjones",
+      "environment": "production",
+      "status": "active",
+      "cname": "drjones.wpengine.com",
+      "php_version": "8.2",
+      "is_multisite": false,
+      "account": {"id": "acc_001"},
+      "primary_domain": "drjones.com"
+    },
+    {
+      "id": "inst_002",
+      "name": "smithderm",
+      "environment": "production",
+      "status": "active",
+      "cname": "smithderm.wpengine.com",
+      "php_version": "8.1",
+      "is_multisite": false,
+      "account": {"id": "acc_001"},
+      "primary_domain": "smithderm.com"
+    }
+  ],
+  "count": 2
+}

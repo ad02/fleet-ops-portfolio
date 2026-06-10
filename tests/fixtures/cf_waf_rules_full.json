@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "result": {
+    "id": "ruleset_001",
+    "phase": "http_request_firewall_custom",
+    "rules": [
+      {
+        "id": "rule_000",
+        "expression": "(http.user_agent contains \"Google-InspectionTool\") or (http.user_agent contains \"Schema-Markup-Validator\")",
+        "action": "skip",
+        "description": "validator + crawler allowlist",
+        "enabled": true
+      },
+      {
+        "id": "rule_001",
+        "expression": "(ip.src.country ne \"US\" and not cf.client.bot)",
+        "action": "managed_challenge",
+        "description": "Challenge Non-US Traffic",
+        "enabled": true
+      }
+    ]
+  }
+}

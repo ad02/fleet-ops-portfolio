@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "result": [
+    {"id": "ssl", "value": "strict", "editable": true},
+    {"id": "always_use_https", "value": "on", "editable": true},
+    {"id": "security_header", "value": {"strict_transport_security": {"enabled": true, "max_age": 31536000, "include_subdomains": false, "nosniff": true, "preload": false}}, "editable": true},
+    {"id": "rocket_loader", "value": "off", "editable": true},
+    {"id": "early_hints", "value": "on", "editable": true},
+    {"id": "automatic_platform_optimization", "value": {"enabled": false, "cf": false, "wordpress": false, "wp_plugin": false, "hostnames": [], "cache_by_device_type": false}, "editable": true},
+    {"id": "minify", "value": {"css": "off", "html": "off", "js": "off"}, "editable": true}
+  ]
+}

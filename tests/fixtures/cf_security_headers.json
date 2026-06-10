@@ -1,0 +1,21 @@
+{
+  "success": true,
+  "result": {
+    "id": "ruleset_headers",
+    "phase": "http_response_headers_transform",
+    "rules": [
+      {
+        "id": "rule_headers_001",
+        "expression": "true",
+        "action": "rewrite",
+        "action_parameters": {
+          "headers": {
+            "X-Content-Type-Options": {"operation": "set", "value": "nosniff"},
+            "X-Frame-Options": {"operation": "set", "value": "SAMEORIGIN"},
+            "Referrer-Policy": {"operation": "set", "value": "strict-origin-when-cross-origin"}
+          }
+        }
+      }
+    ]
+  }
+}

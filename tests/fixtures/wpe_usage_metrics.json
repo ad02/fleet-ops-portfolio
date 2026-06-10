@@ -1,0 +1,32 @@
+{
+  "environment_metrics": [
+    {
+      "environment_name": "drjones",
+      "metrics": [
+        {
+          "date": "2026-03-29",
+          "visit_count": 450,
+          "request_origin_count": 12000,
+          "network_origin_bytes": 85000000,
+          "network_cdn_bytes": 320000000,
+          "storage_database_bytes": 524288000,
+          "storage_file_bytes": 2147483648,
+          "database_tables_count": 285,
+          "autoloaded_bytes": 512000
+        },
+        {
+          "date": "2026-03-28",
+          "visit_count": 420,
+          "request_origin_count": 11500,
+          "network_origin_bytes": 80000000,
+          "network_cdn_bytes": 310000000,
+          "storage_database_bytes": 524288000,
+          "storage_file_bytes": 2147483648,
+          "database_tables_count": 285,
+          "autoloaded_bytes": 512000
+        }
+      ]
+    }
+  ],
+  "total_size": 1
+}
